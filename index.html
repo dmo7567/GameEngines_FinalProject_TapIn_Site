@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tap-In Merchant</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: #0f0f23;
+      color: #eee;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 { margin-bottom: 0; }
+    .subtitle { color: #aaa; margin-top: 4px; }
+    .video {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      margin: 24px 0;
+      background: #000;
+    }
+    .video iframe, .video video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    table { border-collapse: collapse; }
+    td { padding: 4px 16px 4px 0; }
+    td:first-child { font-family: monospace; color: #f5c542; }
+    a { color: #6cf; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tap-In Merchant</h1>
+    <p class="subtitle">A soccer top-down/platformer hybrid built in D with SDL3 &mdash; Game Engines Final Project | Daniel Morales</p>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+              title="Tap-In Merchant demo" allowfullscreen></iframe>
+    </div>
+
+
+    <h2>About</h2>
+    <p>
+      Hit every target on the field before you run out of kicks, while dodging
+      falling cones. Four levels with different field sizes, loaded from JSON,
+      plus a built-in tile editor for changing the fields.
+    </p>
+
+    <h2>Controls</h2>
+    <table>
+      <tr><td>W A S D</td><td>Move around the field</td></tr>
+      <tr><td>E</td><td>Jump</td></tr>
+      <tr><td>Space</td><td>Kick (when touching the ball)</td></tr>
+      <tr><td>Tab</td><td>Switch between play and edit mode</td></tr>
+      <tr><td>R</td><td>Retry after game over (not implemented yet)</td></tr>
+    </table>
+
+  </main>
+</body>
+</html>
