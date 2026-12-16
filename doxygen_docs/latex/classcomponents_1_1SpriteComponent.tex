@@ -1,0 +1,87 @@
+\doxysection{components\+::Sprite\+Component Class Reference}
+\hypertarget{classcomponents_1_1SpriteComponent}{}\label{classcomponents_1_1SpriteComponent}\index{components::SpriteComponent@{components::SpriteComponent}}
+
+
+Sprite that holds a texture and position.  
+
+
+
+
+Inheritance diagram for components\+::Sprite\+Component\+:
+% FIG 0
+
+
+Collaboration diagram for components\+::Sprite\+Component\+:
+% FIG 1
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classcomponents_1_1SpriteComponent_a4567af1e861bcb2773bbc7a630e1f5ec}\label{classcomponents_1_1SpriteComponent_a4567af1e861bcb2773bbc7a630e1f5ec} 
+{\bfseries this} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer, string filepath)
+\item 
+override void \mbox{\hyperlink{classcomponents_1_1SpriteComponent_ab12f2fa5a5ac6b51115a7fffacf59903}{Update}} ()
+\item 
+override void \mbox{\hyperlink{classcomponents_1_1SpriteComponent_aa0d8625a2b9df0f7e8d7626060cef55a}{Render}} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classcomponents_1_1SpriteComponent_a1b391fabfe43174c735db1f1be12d8fe}\label{classcomponents_1_1SpriteComponent_a1b391fabfe43174c735db1f1be12d8fe} 
+float {\bfseries m\+XPos} =50
+\item 
+\Hypertarget{classcomponents_1_1SpriteComponent_af5df305bd12af521e990df106d41dad5}\label{classcomponents_1_1SpriteComponent_af5df305bd12af521e990df106d41dad5} 
+float {\bfseries m\+YPos} =50
+\item 
+\Hypertarget{classcomponents_1_1SpriteComponent_a27dccbd7ac6dfb3a30df254926e770ce}\label{classcomponents_1_1SpriteComponent_a27dccbd7ac6dfb3a30df254926e770ce} 
+SDL\+\_\+\+FRect {\bfseries m\+Rectangle}
+\item 
+\Hypertarget{classcomponents_1_1SpriteComponent_a31f8ddb3f96fc70ab2cd80f699151b4b}\label{classcomponents_1_1SpriteComponent_a31f8ddb3f96fc70ab2cd80f699151b4b} 
+SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} {\bfseries m\+Texture}
+\item 
+\Hypertarget{classcomponents_1_1SpriteComponent_a493805697f1f6bf571535da7a1d619b3}\label{classcomponents_1_1SpriteComponent_a493805697f1f6bf571535da7a1d619b3} 
+int {\bfseries m\+Frame}
+\item 
+\Hypertarget{classcomponents_1_1SpriteComponent_a2c5bee888024681df7a113411f8c38df}\label{classcomponents_1_1SpriteComponent_a2c5bee888024681df7a113411f8c38df} 
+bool {\bfseries m\+Ground\+Reset} = false
+\item 
+\Hypertarget{classcomponents_1_1SpriteComponent_afa78ac1524d26f243ce33b77511fbea9}\label{classcomponents_1_1SpriteComponent_afa78ac1524d26f243ce33b77511fbea9} 
+STATE {\bfseries m\+State}
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{classcomponents_1_1Component}{components\+::\+Component}}}
+\begin{DoxyCompactItemize}
+\item 
+Game\+Object \texorpdfstring{$\ast$}{*} {\bfseries m\+Owner}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sprite that holds a texture and position. 
+
+\label{doc-func-members}
+\Hypertarget{classcomponents_1_1SpriteComponent_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcomponents_1_1SpriteComponent_aa0d8625a2b9df0f7e8d7626060cef55a}\index{components::SpriteComponent@{components::SpriteComponent}!Render@{Render}}
+\index{Render@{Render}!components::SpriteComponent@{components::SpriteComponent}}
+\doxysubsubsection{\texorpdfstring{Render()}{Render()}}
+{\footnotesize\ttfamily \label{classcomponents_1_1SpriteComponent_aa0d8625a2b9df0f7e8d7626060cef55a} 
+override void components\+::\+Sprite\+Component\+::\+Render (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classcomponents_1_1Component}{components\+::\+Component}}.
+
+\Hypertarget{classcomponents_1_1SpriteComponent_ab12f2fa5a5ac6b51115a7fffacf59903}\index{components::SpriteComponent@{components::SpriteComponent}!Update@{Update}}
+\index{Update@{Update}!components::SpriteComponent@{components::SpriteComponent}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily \label{classcomponents_1_1SpriteComponent_ab12f2fa5a5ac6b51115a7fffacf59903} 
+override void components\+::\+Sprite\+Component\+::\+Update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classcomponents_1_1Component}{components\+::\+Component}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+source/components.\+d\end{DoxyCompactItemize}

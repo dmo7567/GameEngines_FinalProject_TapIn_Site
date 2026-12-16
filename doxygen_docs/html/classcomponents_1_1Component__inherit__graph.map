@@ -1,0 +1,13 @@
+<map id="components::Component" name="components::Component">
+<area shape="rect" id="Node000001" title="Main interface for components." alt="" coords="5,109,190,137"/>
+<area shape="rect" id="Node000002" href="$classcomponents_1_1AimComponent.html" title="A vector indicator that helps user identify where the ball will be kicked (uses Vec2 library from Pse..." alt="" coords="251,5,462,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,99,180,70,237,43,279,32,275,35,239,48,183,75,134,103"/>
+<area shape="rect" id="Node000003" href="$classcomponents_1_1CoinComponent.html" title="Coin component left&#45;over from starter code from previous Pset." alt="" coords="250,57,463,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,103,286,84,281,87,186,108"/>
+<area shape="rect" id="Node000004" href="$classcomponents_1_1SpriteComponent.html" title="Sprite that holds a texture and position." alt="" coords="245,109,468,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="205,121,247,122,242,124,206,126"/>
+<area shape="rect" id="Node000005" href="$classcomponents_1_1TextureComponent.html" title="A component for non&#45;animated objects." alt="" coords="240,161,472,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="185,138,286,160,281,162,185,143"/>
+<area shape="rect" id="Node000006" href="$classcomponents_1_1TilemapComponent.html" title="Tile component adapted from the Pset 07 starter code." alt="" coords="238,213,475,241"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="133,143,183,172,239,198,280,213,274,213,237,203,180,176,132,148"/>
+</map>

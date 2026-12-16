@@ -1,0 +1,41 @@
+\doxysection{Gravity\+Script Class Reference}
+\hypertarget{classGravityScript}{}\label{classGravityScript}\index{GravityScript@{GravityScript}}
+
+
+Purpose of the gravity script is to slowly reduce the players position.  
+
+
+
+
+Inheritance diagram for Gravity\+Script\+:
+% FIG 0
+
+
+Collaboration diagram for Gravity\+Script\+:
+% FIG 1
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classGravityScript_a97f79555ad9af416cbd54949a011fbb3}\label{classGravityScript_a97f79555ad9af416cbd54949a011fbb3} 
+override void {\bfseries Update} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classGravityScript_a032c9378d5c89ff5b5a1e80520b96be7}\label{classGravityScript_a032c9378d5c89ff5b5a1e80520b96be7} 
+float {\bfseries y\+Velocity} = 0.\+0f
+\item 
+\Hypertarget{classGravityScript_ad8e4962e7d72202f6fb972ee99d3c150}\label{classGravityScript_ad8e4962e7d72202f6fb972ee99d3c150} 
+float {\bfseries gravity} = 0.\+981f
+\item 
+\Hypertarget{classGravityScript_a1ba3474e41cfc8fad037e391a057cd71}\label{classGravityScript_a1ba3474e41cfc8fad037e391a057cd71} 
+float {\bfseries max\+Velocity} = 14.\+0f
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Purpose of the gravity script is to slowly reduce the players position. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+source/player.\+d\end{DoxyCompactItemize}

@@ -1,0 +1,7 @@
+<map id="source/gameobject.d" name="source/gameobject.d">
+<area shape="rect" id="Node000001" title=" " alt="" coords="26,5,184,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,93,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,32,70,71,66,67,93,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="117,81,205,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="116,31,145,69,139,69,114,36"/>
+</map>

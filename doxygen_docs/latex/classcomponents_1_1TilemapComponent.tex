@@ -1,0 +1,101 @@
+\doxysection{components\+::Tilemap\+Component Class Reference}
+\hypertarget{classcomponents_1_1TilemapComponent}{}\label{classcomponents_1_1TilemapComponent}\index{components::TilemapComponent@{components::TilemapComponent}}
+
+
+Inheritance diagram for components\+::Tilemap\+Component\+:
+% FIG 0
+
+
+Collaboration diagram for components\+::Tilemap\+Component\+:
+% FIG 1
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcomponents_1_1TilemapComponent_af527c4372f93dd67b968cce71e7cd1fc}{this}} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer, string filepath, int one\+Tile\+Size, int x\+Tiles, int y\+Tiles, int tilemap\+XSize, int tilemap\+YSize)
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_a9ad51e3afcc5c1cc1246213e6379464a}\label{classcomponents_1_1TilemapComponent_a9ad51e3afcc5c1cc1246213e6379464a} 
+void {\bfseries Generate\+Random\+World} ()
+\item 
+override void \mbox{\hyperlink{classcomponents_1_1TilemapComponent_a4c6fe12b46f259b20751ad9d62943564}{Update}} ()
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_af8efa746de441145af41ce0ce6d4237f}\label{classcomponents_1_1TilemapComponent_af8efa746de441145af41ce0ce6d4237f} 
+void {\bfseries Render\+Tile} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer, int tile, int x, int y, int zoom\+Factor=1)
+\begin{DoxyCompactList}\small\item\em Draw a specific tile from our tilemap. \end{DoxyCompactList}\item 
+override void \mbox{\hyperlink{classcomponents_1_1TilemapComponent_a2ac3737ba72a73fef873fba3249843a4}{Render}} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer)
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_a475b1e82725d096346910c617171bfc6}\label{classcomponents_1_1TilemapComponent_a475b1e82725d096346910c617171bfc6} 
+int {\bfseries Get\+Tile\+At\+Pixel\+Position} (float pixelX, float pixelY)
+\begin{DoxyCompactList}\small\item\em Returns the tile at a specific pixel position in the world space. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_a31bc6443391d3e4fa4e23338c32f6fbe}\label{classcomponents_1_1TilemapComponent_a31bc6443391d3e4fa4e23338c32f6fbe} 
+SDL\+\_\+\+FRect\mbox{[}$\,$\mbox{]} {\bfseries m\+Rect\+Tiles}
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_a63ea625801c85c13a787b0340df24e70}\label{classcomponents_1_1TilemapComponent_a63ea625801c85c13a787b0340df24e70} 
+SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} {\bfseries m\+Texture}
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_ae73d8aa8e0751d143a8f719a27880e15}\label{classcomponents_1_1TilemapComponent_ae73d8aa8e0751d143a8f719a27880e15} 
+int {\bfseries m\+One\+Tile\+Size}
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_a4009dea23f76e01d401d2fbdf4033a62}\label{classcomponents_1_1TilemapComponent_a4009dea23f76e01d401d2fbdf4033a62} 
+int {\bfseries m\+XTiles}
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_ad6713d8c5a40a646deab256435654ff4}\label{classcomponents_1_1TilemapComponent_ad6713d8c5a40a646deab256435654ff4} 
+int {\bfseries m\+YTiles}
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_a5b8c596ada6c1d41dee43b4fb9536850}\label{classcomponents_1_1TilemapComponent_a5b8c596ada6c1d41dee43b4fb9536850} 
+int {\bfseries m\+Tile\+Map\+XSize}
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_a09c8157f42a20372011c2fbd8b9cc20b}\label{classcomponents_1_1TilemapComponent_a09c8157f42a20372011c2fbd8b9cc20b} 
+int {\bfseries m\+Tile\+Map\+YSize}
+\item 
+\Hypertarget{classcomponents_1_1TilemapComponent_a073d3b483730c95660e54f4cff1037b6}\label{classcomponents_1_1TilemapComponent_a073d3b483730c95660e54f4cff1037b6} 
+int\mbox{[}$\,$\mbox{]} {\bfseries m\+Tile\+Data}
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{classcomponents_1_1Component}{components\+::\+Component}}}
+\begin{DoxyCompactItemize}
+\item 
+Game\+Object \texorpdfstring{$\ast$}{*} {\bfseries m\+Owner}
+\end{DoxyCompactItemize}
+
+
+\label{doc-constructors}
+\Hypertarget{classcomponents_1_1TilemapComponent_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcomponents_1_1TilemapComponent_af527c4372f93dd67b968cce71e7cd1fc}\index{components::TilemapComponent@{components::TilemapComponent}!this@{this}}
+\index{this@{this}!components::TilemapComponent@{components::TilemapComponent}}
+\doxysubsubsection{\texorpdfstring{this()}{this()}}
+{\footnotesize\ttfamily \label{classcomponents_1_1TilemapComponent_af527c4372f93dd67b968cce71e7cd1fc} 
+components\+::\+Tilemap\+Component\+::this (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer}{, }\item[{string}]{filepath}{, }\item[{int}]{one\+Tile\+Size}{, }\item[{int}]{x\+Tiles}{, }\item[{int}]{y\+Tiles}{, }\item[{int}]{tilemap\+XSize}{, }\item[{int}]{tilemap\+YSize}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Constructor tile\+Size is the \textquotesingle{}square 
+
+\label{doc-func-members}
+\Hypertarget{classcomponents_1_1TilemapComponent_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcomponents_1_1TilemapComponent_a2ac3737ba72a73fef873fba3249843a4}\index{components::TilemapComponent@{components::TilemapComponent}!Render@{Render}}
+\index{Render@{Render}!components::TilemapComponent@{components::TilemapComponent}}
+\doxysubsubsection{\texorpdfstring{Render()}{Render()}}
+{\footnotesize\ttfamily \label{classcomponents_1_1TilemapComponent_a2ac3737ba72a73fef873fba3249843a4} 
+override void components\+::\+Tilemap\+Component\+::\+Render (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classcomponents_1_1Component}{components\+::\+Component}}.
+
+\Hypertarget{classcomponents_1_1TilemapComponent_a4c6fe12b46f259b20751ad9d62943564}\index{components::TilemapComponent@{components::TilemapComponent}!Update@{Update}}
+\index{Update@{Update}!components::TilemapComponent@{components::TilemapComponent}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily \label{classcomponents_1_1TilemapComponent_a4c6fe12b46f259b20751ad9d62943564} 
+override void components\+::\+Tilemap\+Component\+::\+Update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classcomponents_1_1Component}{components\+::\+Component}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+source/components.\+d\end{DoxyCompactItemize}
