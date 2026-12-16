@@ -37,6 +37,35 @@
     td { padding: 4px 16px 4px 0; }
     td:first-child { font-family: monospace; color: #f5c542; }
     a { color: #6cf; }
+    .gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+.gallery figure {
+  margin: 0;
+}
+.gallery img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+}
+.gallery figcaption {
+  font-size: 0.85em;
+  color: #aaa;
+  margin-top: 4px;
+}
+.gallery .wide {
+  grid-column: 1 / -1;   /* span every column */
+}
+main img {
+  max-width: 100%;
+  height: auto;
+}
+main figure {
+  margin: 24px 0;
+}
   </style>
 </head>
 <body>
@@ -44,7 +73,7 @@
     <h1>Tap-In Merchant</h1>
     <p class="subtitle">A soccer top-down/platformer hybrid built in D with SDL3 | CPSC4791: Building Game Engines Final Project | Daniel Morales</p>
     <div class="video">
-      <iframe src="https://drive.google.com/file/d/1ClZXr0CRrdBPFcD1xq-FmzlFSX765_Qy/preview"
+      <iframe src="https://drive.google.com/file/d/18xnHm8moPdSR99zmgPuvkXaigl9h2-hD/view?usp=sharing"
               title="Tap-In Merchant demo" allow="autoplay" allowfullscreen></iframe>
     </div>
 
@@ -60,13 +89,67 @@
     <table>
       <tr><td>W A S D</td><td>Move around the field</td></tr>
       <tr><td>E</td><td>Jump</td></tr>
-      <tr><td>Space</td><td>Kick (when touching the ball)</td></tr>
-      <tr><td>Tab</td><td>Switch between play and edit mode</td></tr>
-      <tr><td>R</td><td>Retry after game over (not implemented yet)</td></tr>
+      <tr><td>Space</td><td>Kick (when touching the ball).</td></tr>
+      <tr><td>Tab</td><td>Switch between play and edit mode.</td></tr>
+      <tr><td>R</td><td>Retry after game over.</td></tr>
     </table>
 
+    <h2>Screenshots</h2>
+    <div class="gallery">
+      <figure>
+        <a href="menu.png"><img src="images/menu.png" alt="Main menu"></a>
+        <figcaption>Main menu</figcaption>
+      </figure>
+      <figure>
+        <a href="s1.png"><img src="images/s1.png" alt="Level 1"></a>
+        <figcaption>Level 1</figcaption>
+      </figure>
+      <figure>
+        <a href="s1edit.png"><img src="images/s1edit.png" alt="Level 1 in edit mode"></a>
+        <figcaption>Edit mode</figcaption>
+      </figure>
+      <figure>
+        <a href="s2.png"><img src="images/s2.png" alt="Level 2"></a>
+        <figcaption>Level 2</figcaption>
+      </figure>
+      <figure>
+        <a href="s3.png"><img src="images/s3.png" alt="Level 3"></a>
+        <figcaption>Level 3</figcaption>
+      </figure>
+      <figure>
+        <a href="s4.png"><img src="images/s4.png" alt="Level 4"></a>
+        <figcaption>Level 4</figcaption>
+      </figure>
+    </div>
+
     <h2>Documentation</h2>
-    <p><a href="doxygen_docs/html/index.html">Engine documentation (Doxygen)</a></p>
+    <p><a href="doxygen_docs/html/index.html">Engine Documentation (Doxygen)</a></p>
+
+    <h2>Engine Architecture</h2>    
+    <figure>
+        <a href="EngineArchitecture.png"><img src="images/EngineArchitecture.png" alt="Engine architecture diagram"></a>
+    </figure>
+
+    <h2>Game Binary (Linux)</h2>
+    <a href="prog" download>Download Binary (Linux)</a>
+
+    <h2>Post Mortem</h2>
+    <p>
+      With an additional eight weeks, I would improve the game in at least three areas:
+      artwork, code, and editing features. <br><br>
+      
+      For artwork, it would be rewarding to spend more time making a really modular set of designs that could 
+      allow for really creative arenas for the game to take place in (think the Moon or Mars).<br><br>
+  
+      For code quality, the number one issue I would resolve with more time is the collision checking.
+      Instead of having individual objects check for their own collisions, a better, more scalable version would handle these in a
+      less scattered and more centralized manner, as seen in lecture. Overall, the code could have been structured better by leaning more into the collision patterns seen in some of the problem sets. <br><br>
+
+      Although I am satisfied with the ASCII method of scene storing I used, having more control of the 
+      game's world and environment would be a priority.
+      For the editing features, allowing for obstacles and ball placements to be drag-and-droppable would be amazing.
+      Also, adding static obstacles would really make this a more traditional and enjoyable platformer.<br><br>
+    </p>
 
   </main>
 </body>
